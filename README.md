@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
@@ -18,3 +19,16 @@ If you are developing a production application, we recommend using TypeScript wi
 =======
 # digital
 >>>>>>> ee7b9670bcd4e5c0fc191d6544fdc77853b4fa5d
+=======
+# digital
+
+# PUNIT DIGITAL
+
+Professional Website Development, Digital Marketing, SEO and Social Media Services.
+
+## Contact
+
+- Email: Punitraval6553@gmail.com
+- WhatsApp: +91 75739 09432
+- Instagram: https://instagram.com/punit.21__
+>>>>>>> 75c2cbbffba0e3779328e9d411377c99949bf7b5
